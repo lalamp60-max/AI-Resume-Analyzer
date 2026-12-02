@@ -1,30 +1,10 @@
 # 🤖 AI Resume Analyzer
 
-\<p align="center">
+### Machine Learning Based Resume Analysis and Job Matching System
 
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python](https://img.shields.io/badge/Python-3.13-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-TF--IDF-green](https://img.shields.io/badge/Machine%20Learning-TF--IDF-green)" />
-&#x20; \<img src="[https://img.shields.io/badge/NLP-spaCy-orange](https://img.shields.io/badge/NLP-spaCy-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit](https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Live-success](https://img.shields.io/badge/Status-Live-success)" />
+An AI-powered web application that analyzes resumes, extracts technical skills, evaluates resume quality, and predicts how well a candidate's resume matches a selected job role or custom job description.
 
-\</p>
-
-\<h2 align="center">
-&#x20; AI Powered Resume Analysis and Job Matching System
-\</h2>
-
-\<p align="center">
-
-&#x20; \<a href="[https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/](https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Click_Here-brightgreen?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-Click_Here-brightgreen?style=for-the-badge)" />   \</a>
-
-&#x20; \<a href="[https://github.com/lalamp60-max/AI-Resume-Analyzer](https://github.com/lalamp60-max/AI-Resume-Analyzer)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge\&logo=github)" />   \</a>
-
-\</p>
-
-An AI-powered web application that analyzes resumes, extracts technical skills, evaluates resume quality, and matches resumes with selected job roles or custom job descriptions.
-
-The application is developed using Python, Machine Learning, Natural Language Processing (NLP), Pandas, NumPy, Scikit-learn, spaCy, and Streamlit.
+The application is developed using **Python, Machine Learning, Natural Language Processing (NLP), Scikit-learn, spaCy, and Streamlit.**
 
 ## 📌 Project Overview
 
@@ -32,7 +12,7 @@ The AI Resume Analyzer helps students and job seekers evaluate their resumes and
 
 Users can upload their resumes in PDF or DOCX format, select a target job role, or provide a custom job description.
 
-The application analyzes resume content, extracts relevant technical skills, calculates job matching scores, evaluates resume quality, and provides personalized recommendations to improve resumes.
+The application analyzes resume content, extracts relevant technical skills, calculates job matching scores, evaluates resume quality, and provides personalized recommendations to improve the resume.
 
 It also provides analysis history, resume version comparison, downloadable PDF reports, and visual analytics.
 
@@ -42,7 +22,7 @@ It also provides analysis history, resume version comparison, downloadable PDF r
 - Extract relevant technical skills from uploaded resumes.
 - Analyze resume compatibility with different job roles.
 - Compare resumes with custom job descriptions.
-- Identify matching and missing skills.
+- Identify matching skills and missing skills.
 - Evaluate resume quality and completeness.
 - Provide personalized resume improvement suggestions.
 - Maintain previous resume analysis records.
@@ -52,21 +32,18 @@ It also provides analysis history, resume version comparison, downloadable PDF r
 ## ✨ Features
 
 ### 1. Home Dashboard
-
 - Interactive and user-friendly dashboard.
 - Professional application interface.
 - Easy navigation between application sections.
 - Overview of resume analysis functionality.
 
 ### 2. Resume Upload and Parsing
-
 - Upload resumes in PDF format.
 - Upload resumes in DOCX format.
 - Extract text automatically from uploaded resumes.
 - Process extracted resume content for further analysis.
 
 ### 3. Job Role Selection
-
 Supports analysis for multiple job roles:
 
 - Python Developer
@@ -81,28 +58,24 @@ Supports analysis for multiple job roles:
 - DevOps Engineer
 
 ### 4. Custom Job Description Matching
-
 - Enter a custom job description.
 - Compare resume content with job requirements.
 - Identify matching skills and keywords.
 - Analyze compatibility with the provided job description.
 
 ### 5. Skill Extraction
-
 - Extract technical skills from resumes.
 - Identify relevant skills based on the selected job role.
 - Display matched and missing skills.
 - Analyze technical skill coverage.
 
 ### 6. Resume Matching Score
-
 - Calculate resume and job matching scores.
 - Use TF-IDF and Cosine Similarity for text comparison.
 - Display matching scores visually.
 - Identify areas where the resume matches job requirements.
 
 ### 7. Resume Quality Analysis
-
 - Evaluate resume completeness.
 - Check important resume sections.
 - Identify missing or incomplete sections.
@@ -110,7 +83,6 @@ Supports analysis for multiple job roles:
 - Provide suggestions to improve resume quality.
 
 ### 8. Resume Enhancement Suggestions
-
 - Analyze professional summary.
 - Check project descriptions.
 - Identify weak bullet points.
@@ -119,14 +91,12 @@ Supports analysis for multiple job roles:
 - Provide resume formatting suggestions.
 
 ### 9. Personalized Recommendations
-
 - Recommend skills to improve.
 - Identify skill gaps.
 - Provide job-role-based suggestions.
 - Suggest improvements based on resume analysis.
 
 ### 10. Analysis History
-
 - Store previous resume analysis records using SQLite.
 - View previous analysis details.
 - Display analysis history.
@@ -135,7 +105,6 @@ Supports analysis for multiple job roles:
 - Track previous resume matching and quality scores.
 
 ### 11. Resume Version Comparison
-
 - Compare two previous resume analyses.
 - Compare job matching scores.
 - Compare resume quality scores.
@@ -144,37 +113,34 @@ Supports analysis for multiple job roles:
 - Generate downloadable comparison PDF reports.
 
 ### 12. Download Resume Analysis Report
-
 - Generate individual resume analysis reports.
 - Download analysis results in PDF format.
 - Include matching scores and resume quality details.
 - Include skill analysis and recommendations.
 
 ### 13. Download Comparison Report
-
 - Generate PDF reports for resume version comparisons.
 - Display previous and latest resume scores.
 - Include score differences and improvement summaries.
 
 ## 🛠️ Technologies Used
 
-| Technology        | Purpose                              |
-| ----------------- | ------------------------------------ |
-| Python            | Programming Language                 |
-| Streamlit         | Web Application Framework            |
-| Scikit-learn      | Machine Learning and Text Similarity |
-| TF-IDF            | Text Feature Extraction              |
-| Cosine Similarity | Resume and Job Description Matching  |
-| spaCy             | Natural Language Processing          |
-| Pandas            | Data Processing                      |
-| NumPy             | Numerical Operations                 |
-| PyPDF             | PDF Text Extraction                  |
-| docx2txt          | DOCX Text Extraction                 |
-| SQLite            | Analysis History Storage             |
-| Plotly            | Interactive Visualizations           |
-| Matplotlib        | Data Visualization                   |
-| ReportLab         | PDF Report Generation                |
-| JSON              | Skills Database Storage              |
+| Technology | Purpose |
+|---|---|
+| Python | Backend Programming |
+| Streamlit | Web Application Interface |
+| Machine Learning | Resume and Job Matching |
+| Scikit-learn | TF-IDF and Cosine Similarity |
+| spaCy | Natural Language Processing |
+| Pandas | Data Processing |
+| NumPy | Numerical Operations |
+| PyPDF | PDF Text Extraction |
+| docx2txt | DOCX Text Extraction |
+| SQLite | Analysis History Storage |
+| Plotly | Interactive Visualizations |
+| Matplotlib | Data Visualization |
+| ReportLab | PDF Report Generation |
+| JSON | Skills Database Storage |
 
 ## 🤖 Machine Learning and NLP Techniques
 
@@ -258,7 +224,7 @@ python -m venv venv
 
 ### Step 4: Activate Virtual Environment
 
-Windows:
+For Windows:
 
 ```powershell
 venv\Scripts\activate
@@ -276,7 +242,9 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The application will open in your browser:
+The application will open in your default browser.
+
+Local application URL:
 
 ```text
 http://localhost:8501
@@ -337,19 +305,17 @@ The application provides:
 - Interview preparation recommendations.
 - Integration with online job portals.
 
----
-
 ## 🌐 Live Demo
 
 Try the application here:
 
-[https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/](https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/)
+🚀 **[AI Resume Analyzer – Live Application](https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/)**
 
 ## 💻 GitHub Repository
 
-[https://github.com/lalamp60-max/AI-Resume-Analyzer](https://github.com/lalamp60-max/AI-Resume-Analyzer)
+View the complete source code:
 
----
+**[AI Resume Analyzer – GitHub Repository](https://github.com/lalamp60-max/AI-Resume-Analyzer)**
 
 ## 👩‍💻 Developed By
 
@@ -360,3 +326,7 @@ Information Technology Student
 ## 📜 License
 
 This project is developed for educational and academic purposes.
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
