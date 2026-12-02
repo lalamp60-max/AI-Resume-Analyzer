@@ -1,0 +1,311 @@
+{
+    "Python Developer": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [
+            "Django",
+            "Flask",
+            "FastAPI"
+        ],
+        "libraries": [
+            "NumPy",
+            "Pandas",
+            "Matplotlib",
+            "Requests"
+        ],
+        "databases": [
+            "MySQL",
+            "PostgreSQL",
+            "MongoDB",
+            "SQLite"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Jupyter Notebook"
+        ]
+    },
+
+    "Java Developer": {
+        "programming_languages": [
+            "Java",
+            "SQL",
+            "JavaScript"
+        ],
+        "frameworks": [
+            "Spring",
+            "Spring Boot",
+            "Hibernate"
+        ],
+        "web_technologies": [
+            "HTML",
+            "CSS",
+            "JSP",
+            "Servlets"
+        ],
+        "databases": [
+            "MySQL",
+            "Oracle",
+            "PostgreSQL"
+        ],
+        "tools": [
+            "Eclipse",
+            "IntelliJ IDEA",
+            "Maven",
+            "Git",
+            "GitHub"
+        ]
+    },
+
+    "Web Developer": {
+        "programming_languages": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            "PHP"
+        ],
+        "frameworks": [
+            "React",
+            "Angular",
+            "Vue.js",
+            "Bootstrap"
+        ],
+        "backend": [
+            "Node.js",
+            "Express.js",
+            "Django",
+            "Flask"
+        ],
+        "databases": [
+            "MySQL",
+            "MongoDB",
+            "Firebase"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Postman"
+        ]
+    },
+
+    "Full Stack Developer": {
+        "programming_languages": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            "Java",
+            "SQL"
+        ],
+        "frontend": [
+            "React",
+            "Angular",
+            "Bootstrap",
+            "Tailwind CSS"
+        ],
+        "backend": [
+            "Node.js",
+            "Express.js",
+            "Django",
+            "Spring Boot"
+        ],
+        "databases": [
+            "MySQL",
+            "MongoDB",
+            "PostgreSQL",
+            "Firebase"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "Postman",
+            "VS Code"
+        ]
+    },
+
+    "Data Analyst": {
+        "programming_languages": [
+            "Python",
+            "SQL",
+            "R"
+        ],
+        "libraries": [
+            "Pandas",
+            "NumPy",
+            "Matplotlib",
+            "Seaborn"
+        ],
+        "visualization": [
+            "Power BI",
+            "Tableau",
+            "Excel"
+        ],
+        "databases": [
+            "MySQL",
+            "PostgreSQL",
+            "SQL Server"
+        ],
+        "tools": [
+            "Jupyter Notebook",
+            "Git",
+            "GitHub"
+        ]
+    },
+
+    "Data Scientist": {
+        "programming_languages": [
+            "Python",
+            "R",
+            "SQL"
+        ],
+        "libraries": [
+            "NumPy",
+            "Pandas",
+            "Matplotlib",
+            "Seaborn",
+            "Scikit-learn"
+        ],
+        "machine_learning": [
+            "Machine Learning",
+            "Deep Learning",
+            "Natural Language Processing",
+            "Statistical Analysis"
+        ],
+        "databases": [
+            "MySQL",
+            "MongoDB",
+            "PostgreSQL"
+        ],
+        "tools": [
+            "Jupyter Notebook",
+            "Git",
+            "GitHub"
+        ]
+    },
+
+    "Machine Learning Engineer": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "libraries": [
+            "NumPy",
+            "Pandas",
+            "Scikit-learn",
+            "TensorFlow",
+            "PyTorch"
+        ],
+        "concepts": [
+            "Machine Learning",
+            "Deep Learning",
+            "Neural Networks",
+            "Model Training",
+            "Model Evaluation"
+        ],
+        "tools": [
+            "Jupyter Notebook",
+            "Git",
+            "GitHub",
+            "Docker"
+        ],
+        "cloud": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft Azure"
+        ]
+    },
+
+    "AI Engineer": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "libraries": [
+            "TensorFlow",
+            "PyTorch",
+            "Scikit-learn",
+            "NumPy",
+            "Pandas"
+        ],
+        "concepts": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Natural Language Processing",
+            "Computer Vision",
+            "Generative AI",
+            "Large Language Models"
+        ],
+        "tools": [
+            "Jupyter Notebook",
+            "Git",
+            "GitHub",
+            "Docker"
+        ]
+    },
+
+    "Cloud Engineer": {
+        "programming_languages": [
+            "Python",
+            "Java",
+            "Bash"
+        ],
+        "cloud_platforms": [
+            "AWS",
+            "Microsoft Azure",
+            "Google Cloud"
+        ],
+        "concepts": [
+            "Cloud Computing",
+            "Virtualization",
+            "Networking",
+            "Cloud Security",
+            "Load Balancing"
+        ],
+        "tools": [
+            "Docker",
+            "Kubernetes",
+            "Terraform",
+            "Git",
+            "Linux"
+        ]
+    },
+
+    "DevOps Engineer": {
+        "programming_languages": [
+            "Python",
+            "Bash",
+            "Shell Scripting"
+        ],
+        "devops_tools": [
+            "Jenkins",
+            "Docker",
+            "Kubernetes",
+            "Ansible",
+            "Terraform"
+        ],
+        "cloud_platforms": [
+            "AWS",
+            "Microsoft Azure",
+            "Google Cloud"
+        ],
+        "concepts": [
+            "CI/CD",
+            "Continuous Integration",
+            "Continuous Deployment",
+            "Infrastructure as Code",
+            "Linux",
+            "Monitoring"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "GitLab"
+        ]
+    }
+}

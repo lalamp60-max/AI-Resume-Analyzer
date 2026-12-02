@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database
+history.db
+*.db
+
+# Generated reports
+reports/
+*.pdf
+
+# IDE
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
