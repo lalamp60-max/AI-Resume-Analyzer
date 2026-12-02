@@ -1,5 +1,31 @@
 # 🤖 AI Resume Analyzer
 
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python">
+  <img src="https://img.shields.io/badge/Machine%20Learning-TF--IDF-green">
+  <img src="https://img.shields.io/badge/NLP-spaCy-orange">
+  <img src="https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit">
+  <img src="https://img.shields.io/badge/Status-Live-success">
+
+</p>
+
+<h2 align="center">
+  AI Powered Resume Analysis and Job Matching System
+</h2>
+
+<p align="center">
+
+  <a href="https://ai-resume-analyzer-atts6bouqr5qqvsemwoibj.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Click_Here-brightgreen?style=for-the-badge">
+  </a>
+
+  <a href="https://github.com/lalamp60-max/AI-Resume-Analyzer">
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github">
+  </a>
+
+</p>
+
 ### Machine Learning Based Resume Analysis and Job Matching System
 
 An AI-powered web application that analyzes resumes, extracts technical skills, evaluates resume quality, and predicts how well a candidate's resume matches a selected job role or custom job description.
