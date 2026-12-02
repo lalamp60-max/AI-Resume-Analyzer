@@ -11,7 +11,7 @@
 </p>
 
 <h2 align="center">
-  AI Powered Resume Analysis and Job Matching System
+  AI and Machine Learning Based Resume Analysis and Job Matching System
 </h2>
 
 <p align="center">
@@ -25,8 +25,6 @@
   </a>
 
 </p>
-
-### Machine Learning Based Resume Analysis and Job Matching System
 
 An AI-powered web application that analyzes resumes, extracts technical skills, evaluates resume quality, and predicts how well a candidate's resume matches a selected job role or custom job description.
 
